@@ -12,7 +12,7 @@ h6,
 }
 
 #outer {
-  background: #B8B0A0;
+  background: #BBAA97;
   background-image: url("https://i.postimg.cc/4ds1Fxvx/BG.png");
   background-size: cover;
   background-repeat: no-repeat;
@@ -42,7 +42,7 @@ h6,
   height: 22px;
   width: 22px;
   border-radius: 25px;
-  border: 1px solid #B8B0A0;
+  border: 1px solid #BBAA97;
 }
 
 #main {
@@ -67,7 +67,7 @@ h6,
   background-size: 100%;
   background-repeat: repeat;
   border-radius: 15px;
-  border: 1px solid #B8B0A0;
+  border: 1px solid #BBAA97;
 }
 
 #greeting .menu {
@@ -76,8 +76,8 @@ h6,
 
 #header .menu {
   width: 20em;
-  background: #B8B0A0;
-  border: 1px solid #B8B0A0;
+  background: #BBAA97;
+  border: 1px solid #BBAA97;
   font-family: "Century Gothic", "Merriweather", "Times New Roman", sans-serif;
   border-bottom: none;
   font-weight: normal;
@@ -86,7 +86,7 @@ h6,
 
 #header .dropdown .menu a:hover,
 #header .dropdown .menu a:focus {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #1C0003;
 }
 
@@ -107,12 +107,12 @@ h6,
 }
 
 #header .dropdown:hover a {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #1C0003 !important;
 }
 
 #greeting .user > li:nth-of-type(3) a:hover {
-  background: B8B0A0;
+  background: BBAA97;
   color: #1C0003 !important;
 }
 
@@ -145,8 +145,9 @@ h6,
 .social.module h3.heading {
   color: #121214;
   font-variant: small-caps;
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border-radius: 10px;
@@ -157,8 +158,9 @@ h6,
 .latest.messages.module.odd h3.heading,
 .social.module h3.heading {
   border-bottom: none;
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border-radius: 10px;
@@ -168,8 +170,9 @@ div.favorite.module {
   padding: 10px;
   box-sizing: border-box;
   border-radius: 20px;
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   box-shadow: none;
@@ -177,8 +180,9 @@ div.favorite.module {
 
 .splash .favorite li:nth-of-type(2n+1) a,
 .splash .favorite li:nth-of-type(2n+2) a {
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   color: #121214;
@@ -194,7 +198,7 @@ div.favorite.module {
 
 .splash .favorite li:nth-of-type(2n+1) a:hover,
 .splash .favorite li:nth-of-type(2n+2) a:hover {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #1C0003 !important;
 }
 
@@ -230,26 +234,26 @@ div.favorite.module {
 
 .splash .favorite::after {
   content: " 𝕯𝖗𝖆𝖈𝖔 𝖉𝖔𝖗𝖒𝖎𝖊𝖓𝖘 𝖓𝖚𝖓𝖖𝖚𝖆𝖒 𝖙𝖎𝖙𝖎𝖑𝖑𝖆𝖓𝖉𝖚𝖘 ";
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
-  background-attachment: fixed;
-  background-position: center;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  transform: translateY(5px);
+  transform: translateY(18px);
+  border-radius: 10px;
   text-align: center;
-  font-size: 13px;
+  font-size: 14px;
   color: #121214;
   opacity: 1;
   white-space: pre;
-  border-radius: 10px;
 }
 
 .news.index.group li.post.group {
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border-radius: 10px;
@@ -271,15 +275,16 @@ div.social.module {
   padding: 10px;
   box-sizing: border-box;
   border-radius: 20px;
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   box-shadow: none;
 }
 
 .social.module p {
-  padding-left: 83px;
+  padding-left: 90px;
   background: url("https://i.postimg.cc/Y9MxyCNL/Follow-Us-Icon.png");
   background-size: 80px 80px;
   background-position-x: left;
@@ -297,9 +302,9 @@ ul.notes,
 .kudos_error,
 .alert.flash,
 .LV_invalid {
-  background: #B8B0A0;
+  background: #BBAA97;
   border-radius: 8px;
-  border: 2px solid #B8B0A0;
+  border: 2px solid #BBAA97;
   padding: 1em;
   color: #121214;
 }
@@ -315,8 +320,9 @@ button,
 .current,
 .actions label {
   background: rgba(2, 20, 33, 0.7);
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border: 0.5px dashed #3D322A;
@@ -338,7 +344,7 @@ label.action:hover,
 a.current,
 a:link.current,
 .current a:visited {
-  background: #B8B0A0;
+  background: #BBAA97;
   border: 1px solid transparent;
   color: #1C0003 !important;
   border-radius: 8px;
@@ -351,15 +357,15 @@ fieldset fieldset fieldset,
 fieldset fieldset dl dl,
 dd.hideme,
 form blockquote.userstuff {
-  background: #B8B0A0;
-  border: 2px solid #B8B0A0;
+  background: #BBAA97;
+  border: 2px solid #BBAA97;
   border-radius: 8px;
   color: #121214;
 }
 
 fieldset.warnings,
 fieldset fieldset {
-  background: #B8B0A0;
+  background: #BBAA97;
 }
 
 .filters dl {
@@ -368,8 +374,8 @@ fieldset fieldset {
 }
 
 .javascript .filters fieldset {
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/4ds1Fxvx/BG.png");
+  background-size: contain;
   background-repeat: no-repeat;
   background-attachment: fixed;
   background-position: center;
@@ -377,16 +383,16 @@ fieldset fieldset {
 }
 
 .filtering .filters {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #121214;
 }
 
 input,
 textarea,
 select {
-  background: rgba(153, 146, 132, 0.7);
+  background: rgba(175, 157, 135, 0.7);
   color: #121214;
-  border: 2px solid #B8B0A0;
+  border: 2px solid #BBAA97;
   border-radius: 8px;
   padding-left: .5em;
 }
@@ -396,7 +402,7 @@ select:focus,
 textarea:focus,
 .autocomplete div.dropdown ul,
 .search [role="tooltip"] {
-  background: #ADA592;
+  background: #BFAF9D;
   color: #210E0E;
   padding-left: .5em;
   border-color: #3D322A;
@@ -412,7 +418,7 @@ p.character_counter {
 }
 
 .autocomplete.dropdown p.notice {
-  background: #B8B0A0;
+  background: #BBAA97;
   padding: none !important;
   color: #121214;
 }
@@ -427,15 +433,15 @@ dt.notes {
 
 form.verbose legend,
 .verbose form legend {
-  background: #B8B0A0;
-  border: 2px solid #B8B0A0;
+  background: #BBAA97;
+  border: 2px solid #BBAA97;
   border-radius: 8px;
   color: #121214;
 }
 
 span.question {
-  background: #8C816F;
-  border: 1px solid #8C816F;
+  background: #B9A895;
+  border: 1px solid #B9A895;
   padding: 1px;
   color: #121214;
   font-family: "Century Gothic", "Times New Roman", sans-serif;
@@ -444,8 +450,8 @@ span.question {
 input[type="checkbox"],
 .actions li label input[type="checkbox"] {
   appearance: none;
-  background: #8C816F;
-  border: 1px solid #8C816F;
+  background: #B9A895;
+  border: 1px solid #B9A895;
   width: 15px;
   height: 15px;
   border-radius: 4px;
@@ -458,8 +464,8 @@ input[type="checkbox"]:checked,
 
 input[type=radio] {
   appearance: none;
-  background: #8C816F;
-  border: 1px solid #8C816F;
+  background: #B9A895;
+  border: 1px solid #B9A895;
   width: 12px;
   height: 12px;
   border-radius: 50%;
@@ -470,8 +476,8 @@ input[type=radio]:checked {
 }
 
 .filters .indicator:before {
-  background: #8C816F;
-  border: 1px solid #8C816F;
+  background: #B9A895;
+  border: 1px solid #B9A895;
   background-image: none;
 }
 
@@ -499,7 +505,7 @@ dd.autocomplete li.input {
 
 .resp-sharing-button--bluesky,
 .resp-sharing-button--tumblr {
-  background: #B3A996 !important;
+  background: #C3B5A5 !important;
   border: 1px solid #3D322A !important;
   border-radius: 8px;
   color: #121214 !important;
@@ -523,14 +529,14 @@ div.dynamic {
 }
 
 .bookmark .user {
-  background: #B8B0A0;
-  border: 1px solid #B8B0A0;
+  background: #BBAA97;
+  border: 1px solid #BBAA97;
   color: #121214;
 }
 
 .reading h4.viewed {
-  background: #B8B0A0;
-  border: 1px solid #B8B0A0;
+  background: #BBAA97;
+  border: 1px solid #BBAA97;
   border-radius: 8px;
   padding: .5em;
   margin: .5em;
@@ -543,7 +549,7 @@ dl.index dd {
 }
 
 dl.subscription.index.group {
-  background: #B8B0A0;
+  background: #BBAA97;
   padding: 1em;
   color: #121214;
 }
@@ -556,8 +562,9 @@ dl.subscription.index.group {
 dl.meta,
 form dl {
   background: rgba(1, 14, 23, 0.7);
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border: 2px solid rgba(1, 14, 23, 0.7);
@@ -574,9 +581,9 @@ form dl {
   margin-bottom: 2em;
   padding: 1em;
   width: 97%;
-  border: 2px solid #B8B0A0;
+  border: 2px solid #BBAA97;
   border-radius: 8px;
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #121214;
 }
 
@@ -623,13 +630,13 @@ img[src$="/images/skins/iconsets/default/icon_user.png"] {
 }
 
 .comment div.icon {
-  background: #B8B0A0;
-  border-bottom: 5px solid #B8B0A0;
+  background: #BBAA97;
+  border-bottom: 5px solid #BBAA97;
   border-radius: 8px 0px 0px 0px;
 }
 
 .comment h4.byline {
-  background: #B8B0A0;
+  background: #BBAA97;
   border-radius: 8px;
   color: #121214;
 }
@@ -639,8 +646,8 @@ div.comment {
 }
 
 li.comment {
-  background: #B8B0A0;
-  border: 2px solid #B8B0A0;
+  background: #BBAA97;
+  border: 2px solid #BBAA97;
   border-radius: 8px;
   color: #121214;
 }
@@ -650,7 +657,7 @@ li.comment {
 }
 
 ol.comment.index.group .read {
-  background: #B8B0A0;
+  background: #BBAA97;
   background-size: contain;
   background-repeat: repeat;
   color: #121214;
@@ -662,27 +669,27 @@ ol.comment.index.group .unread {
 }
 
 .replied {
-  border: 1px solid #B8B0A0;
+  border: 1px solid #BBAA97;
   border-radius: 8px;
   background: #3D322A !important;
   color: #121214 !important;
 }
 
 span.unread {
-  border: 1px solid #B8B0A0;
+  border: 1px solid #BBAA97;
   border-radius: 8px;
   background: #3D322A !important;
   color: #121214 !important;
 }
 
 .draft {
-  border: 2px dashed #B8B0A0;
+  border: 2px dashed #BBAA97;
   background: transparent;
   color: #121214;
 }
 
 .draft.work .wrapper {
-  background: #B8B0A0;
+  background: #BBAA97;
 }
 
 #previewpane fieldset {
@@ -694,7 +701,7 @@ span.unread {
 .child,
 .unwrangled,
 .unreviewed {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #121214;
 }
 
@@ -705,7 +712,7 @@ span.unread {
 }
 
 .ui-sortable li:hover {
-  background: #B8B0A0;
+  background: #BBAA97;
   border: none;
   border-radius: 8px;
 }
@@ -723,34 +730,34 @@ span.unread {
 }
 
 .statistics .index li:nth-of-type(2n) {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #121214;
 }
 
 table {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #121214;
 }
 
 thead {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #1C0003;
   font-weight: bold;
   font-size: 120%;
-  border-bottom: 2px solid #B8B0A0;
+  border-bottom: 2px solid #BBAA97;
 }
 
 th,
 tr,
 td {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #121214;
-  border-color: #B8B0A0;
+  border-color: #BBAA97;
 }
 
 span.requested.offered {
   color: #121214;
-  background: #B8B0A0;
+  background: #BBAA97;
 }
 
 span.requested {
@@ -759,8 +766,9 @@ span.requested {
 
 #dashboard {
   background: rgba(1, 14, 23, 0.7);
-  background-image: url("https://64.media.tumblr.com/1e7dc46615da9b733b1993cf412434e6/9bf24634f90d934a-76/s1280x1920/0ec46be0b66d79f6fdef78c0cde7db6ec6f555fb.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border: 3px solid transparent;
@@ -772,8 +780,9 @@ span.requested {
 #dashboard.own,
 .dashboard .own {
   background: rgba(1, 14, 23, 0.7);
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border: 3px solid transparent;
@@ -796,9 +805,9 @@ span.requested {
 }
 
 #dashboard a:hover {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #1C0003;
-  border: 1px solid #B8B0A0;
+  border: 1px solid #BBAA97;
 }
 
 #dashboard ul {
@@ -808,8 +817,9 @@ span.requested {
 .listbox,
 fieldset fieldset.listbox {
   background: rgba(1, 14, 23, 0.7);
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border: 1px solid transparent;
@@ -829,9 +839,10 @@ fieldset fieldset.listbox {
 }
 
 li.blurb {
-  background: rgba(1, 14, 23, 0.7);
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background: rgba(187, 170, 151, 0.7);
+  background-image: url("https://i.postimg.cc/prg9N1s3/Workskin-BG2.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   border: 3px solid transparent;
@@ -843,8 +854,9 @@ li.blurb {
 
 #workskin {
   background: rgba(1, 14, 23, 0.8);
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   margin-top: 2em;
@@ -854,11 +866,11 @@ li.blurb {
 }
 
 ul#chapter_index.expandable.secondary {
-  background-color: #B8B0A0 !important;
+  background-color: #BBAA97 !important;
 }
 
 ul.expandable.secondary:not(#chapter_index) {
-  background-color: #B8B0A0 !important;
+  background-color: #BBAA97 !important;
 }
 
 a.tag,
@@ -885,7 +897,7 @@ h5.fandoms.heading a.tag {
 }
 
 h5.fandoms.heading a.tag:hover {
-  background: #B8B0A0;
+  background: #BBAA97;
   border: none !important;
   box-shadow: none !important;
   color: #1C0003 !important;
@@ -896,7 +908,7 @@ h5.fandoms.heading a.tag:hover {
 }
 
 a.tag:hover {
-  background: #B8B0A0;
+  background: #BBAA97;
   color: #1C0003 !important;
 }
 
@@ -997,14 +1009,15 @@ li.relationships + li.freeforms:before {
   border-radius: 8px;
   margin-bottom: .5em;
   background-color: rgba(2, 20, 33, 0.7);
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
 }
 
 .filters .expanded .expander {
-  background: #B8B0A0 !important;
+  background: #BBAA97 !important;
   background-image: none !important;
   color: #121214;
 }
@@ -1015,8 +1028,9 @@ form dt {
 }
 
 p.kudos {
-  background-image: url("https://i.postimg.cc/k4qyhgNB/Workskin-BG.png");
-  background-size: cover;
+  background-image: url("https://i.postimg.cc/x8WkrF6w/Workskin-BG1.png");
+  background-size: contain;
+  background-repeat: repeat;
   background-attachment: fixed;
   background-position: center;
   position: relative;
@@ -1044,7 +1058,7 @@ p.kudos::before {
   --none: #D6CAB4;
   --g: #D6CAB4;
   --t: #D6CAB4;
-  --m: #B8B0A0;
+  --m: #BBAA97;
   --e: #52422A;
   --ff: #D6CAB4;
   --fm: #D6CAB4;
@@ -1640,3 +1654,4 @@ img[src$="/images/lockblue.png"] {
   content: url("https://i.ibb.co/kVCsBwzY/zerafina-icon-lock-01.png");
   filter: brightness(0) saturate(100%) invert(14%) sepia(82%) saturate(300%) hue-rotate(330deg) brightness(60%) contrast(110%);
 }
+
